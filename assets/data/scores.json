@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-29T18:10:15.248Z",
-  "dateFrom": "2026-11-28",
-  "dateTo": "2026-12-01",
+  "updated": "2026-11-30T00:16:16.045Z",
+  "dateFrom": "2026-11-29",
+  "dateTo": "2026-12-02",
   "competitions": [
     "PL",
     "PD",
@@ -17,15 +17,87 @@
   ],
   "items": [
     {
+      "matchId": 567358,
+      "league": "Primeira Liga",
+      "competitionCode": "PPL",
+      "when": "2026-11-29",
+      "kickoffUTC": "2026-11-29T20:30:00Z",
+      "status": "FINISHED",
+      "home": "Porto",
+      "away": "Sporting CP",
+      "score": "3–0",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 564764,
+      "league": "Primera Division",
+      "competitionCode": "PD",
+      "when": "2026-11-29",
+      "kickoffUTC": "2026-11-29T20:00:00Z",
+      "status": "FINISHED",
+      "home": "Real Sociedad",
+      "away": "Sevilla FC",
+      "score": "2–4",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 559615,
+      "league": "Ligue 1",
+      "competitionCode": "FL1",
+      "when": "2026-11-29",
+      "kickoffUTC": "2026-11-29T19:45:00Z",
+      "status": "FINISHED",
+      "home": "Olympique Lyon",
+      "away": "Monaco",
+      "score": "1–3",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 558511,
+      "league": "Serie A",
+      "competitionCode": "SA",
+      "when": "2026-11-29",
+      "kickoffUTC": "2026-11-29T19:45:00Z",
+      "status": "FINISHED",
+      "home": "Como 1907",
+      "away": "Juventus",
+      "score": "3–0",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 558822,
+      "league": "Eredivisie",
+      "competitionCode": "DED",
+      "when": "2026-11-29",
+      "kickoffUTC": "2026-11-29T19:00:00Z",
+      "status": "FINISHED",
+      "home": "NEC",
+      "away": "Twente",
+      "score": "0–1",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 565872,
+      "league": "Bundesliga",
+      "competitionCode": "BL1",
+      "when": "2026-11-29",
+      "kickoffUTC": "2026-11-29T18:30:00Z",
+      "status": "FINISHED",
+      "home": "Dortmund",
+      "away": "Leverkusen",
+      "score": "1–2",
+      "highlightsUrl": ""
+    },
+    {
       "matchId": 567363,
       "league": "Primeira Liga",
       "competitionCode": "PPL",
       "when": "2026-11-29",
       "kickoffUTC": "2026-11-29T18:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Gil Vicente",
       "away": "Estoril Praia",
-      "score": "0–0",
+      "score": "4–1",
       "highlightsUrl": ""
     },
     {
@@ -34,10 +106,10 @@
       "competitionCode": "PD",
       "when": "2026-11-29",
       "kickoffUTC": "2026-11-29T17:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Celta",
       "away": "Villarreal",
-      "score": "1–1",
+      "score": "1–2",
       "highlightsUrl": ""
     },
     {
@@ -46,22 +118,10 @@
       "competitionCode": "SA",
       "when": "2026-11-29",
       "kickoffUTC": "2026-11-29T17:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Roma",
       "away": "Monza",
-      "score": "3–0",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 560654,
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "when": "2026-11-29",
-      "kickoffUTC": "2026-11-29T16:30:00Z",
-      "status": "IN_PLAY",
-      "home": "Arsenal",
-      "away": "Man City",
-      "score": "1–2",
+      "score": "4–0",
       "highlightsUrl": ""
     },
     {
@@ -70,10 +130,22 @@
       "competitionCode": "BL1",
       "when": "2026-11-29",
       "kickoffUTC": "2026-11-29T16:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Hoffenheim",
       "away": "Augsburg",
       "score": "0–4",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 560654,
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "when": "2026-11-29",
+      "kickoffUTC": "2026-11-29T16:30:00Z",
+      "status": "FINISHED",
+      "home": "Arsenal",
+      "away": "Man City",
+      "score": "2–2",
       "highlightsUrl": ""
     },
     {
@@ -82,10 +154,10 @@
       "competitionCode": "FL1",
       "when": "2026-11-29",
       "kickoffUTC": "2026-11-29T16:15:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Toulouse",
       "away": "Stade Rennais",
-      "score": "3–0",
+      "score": "3–2",
       "highlightsUrl": ""
     },
     {
@@ -149,18 +221,6 @@
       "highlightsUrl": ""
     },
     {
-      "matchId": 560657,
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "when": "2026-11-29",
-      "kickoffUTC": "2026-11-29T14:05:00Z",
-      "status": "FINISHED",
-      "home": "Fulham",
-      "away": "Bournemouth",
-      "score": "1–2",
-      "highlightsUrl": ""
-    },
-    {
       "matchId": 560660,
       "league": "Premier League",
       "competitionCode": "PL",
@@ -170,6 +230,18 @@
       "home": "Sunderland",
       "away": "Tottenham",
       "score": "0–2",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 560657,
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "when": "2026-11-29",
+      "kickoffUTC": "2026-11-29T14:05:00Z",
+      "status": "FINISHED",
+      "home": "Fulham",
+      "away": "Bournemouth",
+      "score": "1–2",
       "highlightsUrl": ""
     },
     {
@@ -197,18 +269,6 @@
       "highlightsUrl": ""
     },
     {
-      "matchId": 558821,
-      "league": "Eredivisie",
-      "competitionCode": "DED",
-      "when": "2026-11-29",
-      "kickoffUTC": "2026-11-29T13:30:00Z",
-      "status": "FINISHED",
-      "home": "Sittard",
-      "away": "Heerenveen",
-      "score": "1–2",
-      "highlightsUrl": ""
-    },
-    {
       "matchId": 558824,
       "league": "Eredivisie",
       "competitionCode": "DED",
@@ -218,6 +278,18 @@
       "home": "Feyenoord",
       "away": "Ajax",
       "score": "1–1",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 558821,
+      "league": "Eredivisie",
+      "competitionCode": "DED",
+      "when": "2026-11-29",
+      "kickoffUTC": "2026-11-29T13:30:00Z",
+      "status": "FINISHED",
+      "home": "Sittard",
+      "away": "Heerenveen",
+      "score": "1–2",
       "highlightsUrl": ""
     },
     {
