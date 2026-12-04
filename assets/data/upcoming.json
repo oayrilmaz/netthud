@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:01:36.689Z",
+  "generatedAt": "2026-12-04T23:14:52.183Z",
   "days": 7,
   "limit": 160,
   "competitions": [
@@ -17,114 +17,6 @@
   ],
   "model": "NetThud Table Model v1",
   "items": [
-    {
-      "matchId": 558812,
-      "id": "upcoming:558812",
-      "league": "Eredivisie",
-      "competitionCode": "DED",
-      "home": "Telstar",
-      "away": "Groningen",
-      "kickoffUTC": "2026-12-04T19:00:00Z",
-      "kickoffLocal": "Dec 4 • 2:00 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.2083,
-        "draw": 0.2676,
-        "away": 0.5241
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 565882,
-      "id": "upcoming:565882",
-      "league": "Bundesliga",
-      "competitionCode": "BL1",
-      "home": "Bayern",
-      "away": "SC Paderborn",
-      "kickoffUTC": "2026-12-04T19:30:00Z",
-      "kickoffLocal": "Dec 4 • 2:30 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.7308,
-        "draw": 0.2348,
-        "away": 0.0344
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 558502,
-      "id": "upcoming:558502",
-      "league": "Serie A",
-      "competitionCode": "SA",
-      "home": "Bologna",
-      "away": "Roma",
-      "kickoffUTC": "2026-12-04T19:45:00Z",
-      "kickoffLocal": "Dec 4 • 2:45 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.0375,
-        "draw": 0.2301,
-        "away": 0.7324
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 559609,
-      "id": "upcoming:559609",
-      "league": "Ligue 1",
-      "competitionCode": "FL1",
-      "home": "Toulouse",
-      "away": "PSG",
-      "kickoffUTC": "2026-12-04T19:45:00Z",
-      "kickoffLocal": "Dec 4 • 2:45 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.0838,
-        "draw": 0.2397,
-        "away": 0.6765
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 564770,
-      "id": "upcoming:564770",
-      "league": "Primera Division",
-      "competitionCode": "PD",
-      "home": "Alavés",
-      "away": "Espanyol",
-      "kickoffUTC": "2026-12-04T20:00:00Z",
-      "kickoffLocal": "Dec 4 • 3:00 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.4744,
-        "draw": 0.3043,
-        "away": 0.2213
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 567365,
-      "id": "upcoming:567365",
-      "league": "Primeira Liga",
-      "competitionCode": "PPL",
-      "home": "Sporting CP",
-      "away": "Marítimo",
-      "kickoffUTC": "2026-12-04T20:15:00Z",
-      "kickoffLocal": "Dec 4 • 3:15 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.7544,
-        "draw": 0.2285,
-        "away": 0.0171
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
     {
       "matchId": 560676,
       "id": "upcoming:560676",
@@ -270,42 +162,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 560678,
-      "id": "upcoming:560678",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Bournemouth",
-      "away": "Hull City",
-      "kickoffUTC": "2026-12-05T15:00:00Z",
-      "kickoffLocal": "Dec 5 • 10:00 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.5063,
-        "draw": 0.2942,
-        "away": 0.1995
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 560674,
-      "id": "upcoming:560674",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Leeds United",
-      "away": "Ipswich Town",
-      "kickoffUTC": "2026-12-05T15:00:00Z",
-      "kickoffLocal": "Dec 5 • 10:00 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.6558,
-        "draw": 0.2536,
-        "away": 0.0907
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 560673,
       "id": "upcoming:560673",
       "league": "Premier League",
@@ -337,6 +193,42 @@
         "home": 0.6926,
         "draw": 0.2444,
         "away": 0.063
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 560678,
+      "id": "upcoming:560678",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Bournemouth",
+      "away": "Hull City",
+      "kickoffUTC": "2026-12-05T15:00:00Z",
+      "kickoffLocal": "Dec 5 • 10:00 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.5063,
+        "draw": 0.2942,
+        "away": 0.1995
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 560674,
+      "id": "upcoming:560674",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Leeds United",
+      "away": "Ipswich Town",
+      "kickoffUTC": "2026-12-05T15:00:00Z",
+      "kickoffLocal": "Dec 5 • 10:00 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.6558,
+        "draw": 0.2536,
+        "away": 0.0907
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -432,19 +324,19 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 564776,
-      "id": "upcoming:564776",
-      "league": "Primera Division",
-      "competitionCode": "PD",
-      "home": "Villarreal",
-      "away": "Real Sociedad",
+      "matchId": 565878,
+      "id": "upcoming:565878",
+      "league": "Bundesliga",
+      "competitionCode": "BL1",
+      "home": "Frankfurt",
+      "away": "Bremen",
       "kickoffUTC": "2026-12-05T17:30:00Z",
       "kickoffLocal": "Dec 5 • 12:30 PM ET",
       "tv": [],
       "hda": {
-        "home": 0.3773,
-        "draw": 0.3389,
-        "away": 0.2839
+        "home": 0.2302,
+        "draw": 0.2736,
+        "away": 0.4962
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -468,19 +360,19 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 565878,
-      "id": "upcoming:565878",
-      "league": "Bundesliga",
-      "competitionCode": "BL1",
-      "home": "Frankfurt",
-      "away": "Bremen",
+      "matchId": 564776,
+      "id": "upcoming:564776",
+      "league": "Primera Division",
+      "competitionCode": "PD",
+      "home": "Villarreal",
+      "away": "Real Sociedad",
       "kickoffUTC": "2026-12-05T17:30:00Z",
       "kickoffLocal": "Dec 5 • 12:30 PM ET",
       "tv": [],
       "hda": {
-        "home": 0.2302,
-        "draw": 0.2736,
-        "away": 0.4962
+        "home": 0.3773,
+        "draw": 0.3389,
+        "away": 0.2839
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -540,6 +432,42 @@
       "model": "NetThud Table Model v1"
     },
     {
+      "matchId": 559604,
+      "id": "upcoming:559604",
+      "league": "Ligue 1",
+      "competitionCode": "FL1",
+      "home": "Monaco",
+      "away": "Angers SCO",
+      "kickoffUTC": "2026-12-05T19:45:00Z",
+      "kickoffLocal": "Dec 5 • 2:45 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.7301,
+        "draw": 0.235,
+        "away": 0.0349
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 559610,
+      "id": "upcoming:559610",
+      "league": "Ligue 1",
+      "competitionCode": "FL1",
+      "home": "Strasbourg",
+      "away": "Lorient",
+      "kickoffUTC": "2026-12-05T19:45:00Z",
+      "kickoffLocal": "Dec 5 • 2:45 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.3338,
+        "draw": 0.3115,
+        "away": 0.3546
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
       "matchId": 559611,
       "id": "upcoming:559611",
       "league": "Ligue 1",
@@ -594,42 +522,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 559604,
-      "id": "upcoming:559604",
-      "league": "Ligue 1",
-      "competitionCode": "FL1",
-      "home": "Monaco",
-      "away": "Angers SCO",
-      "kickoffUTC": "2026-12-05T19:45:00Z",
-      "kickoffLocal": "Dec 5 • 2:45 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.7301,
-        "draw": 0.235,
-        "away": 0.0349
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 559610,
-      "id": "upcoming:559610",
-      "league": "Ligue 1",
-      "competitionCode": "FL1",
-      "home": "Strasbourg",
-      "away": "Lorient",
-      "kickoffUTC": "2026-12-05T19:45:00Z",
-      "kickoffLocal": "Dec 5 • 2:45 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.3338,
-        "draw": 0.3115,
-        "away": 0.3546
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 564773,
       "id": "upcoming:564773",
       "league": "Primera Division",
@@ -648,24 +540,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 558813,
-      "id": "upcoming:558813",
-      "league": "Eredivisie",
-      "competitionCode": "DED",
-      "home": "Sittard",
-      "away": "Zwolle",
-      "kickoffUTC": "2026-12-05T20:00:00Z",
-      "kickoffLocal": "Dec 5 • 3:00 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.6054,
-        "draw": 0.2664,
-        "away": 0.1282
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 560677,
       "id": "upcoming:560677",
       "league": "Premier League",
@@ -679,6 +553,24 @@
         "home": 0.3116,
         "draw": 0.3013,
         "away": 0.3871
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 558813,
+      "id": "upcoming:558813",
+      "league": "Eredivisie",
+      "competitionCode": "DED",
+      "home": "Sittard",
+      "away": "Zwolle",
+      "kickoffUTC": "2026-12-05T20:00:00Z",
+      "kickoffLocal": "Dec 5 • 3:00 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.6054,
+        "draw": 0.2664,
+        "away": 0.1282
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -756,24 +648,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 558818,
-      "id": "upcoming:558818",
-      "league": "Eredivisie",
-      "competitionCode": "DED",
-      "home": "Go Ahead",
-      "away": "Twente",
-      "kickoffUTC": "2026-12-06T13:30:00Z",
-      "kickoffLocal": "Dec 6 • 8:30 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.0583,
-        "draw": 0.2345,
-        "away": 0.7073
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 558811,
       "id": "upcoming:558811",
       "league": "Eredivisie",
@@ -792,37 +666,19 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 559603,
-      "id": "upcoming:559603",
-      "league": "Ligue 1",
-      "competitionCode": "FL1",
-      "home": "Troyes",
-      "away": "Olympique Lyon",
-      "kickoffUTC": "2026-12-06T14:00:00Z",
-      "kickoffLocal": "Dec 6 • 9:00 AM ET",
+      "matchId": 558818,
+      "id": "upcoming:558818",
+      "league": "Eredivisie",
+      "competitionCode": "DED",
+      "home": "Go Ahead",
+      "away": "Twente",
+      "kickoffUTC": "2026-12-06T13:30:00Z",
+      "kickoffLocal": "Dec 6 • 8:30 AM ET",
       "tv": [],
       "hda": {
-        "home": 0.1078,
-        "draw": 0.2446,
-        "away": 0.6476
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 558504,
-      "id": "upcoming:558504",
-      "league": "Serie A",
-      "competitionCode": "SA",
-      "home": "Lazio",
-      "away": "Atalanta",
-      "kickoffUTC": "2026-12-06T14:00:00Z",
-      "kickoffLocal": "Dec 6 • 9:00 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.7475,
-        "draw": 0.2304,
-        "away": 0.0221
+        "home": 0.0583,
+        "draw": 0.2345,
+        "away": 0.7073
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -864,6 +720,42 @@
       "model": "NetThud Table Model v1"
     },
     {
+      "matchId": 559603,
+      "id": "upcoming:559603",
+      "league": "Ligue 1",
+      "competitionCode": "FL1",
+      "home": "Troyes",
+      "away": "Olympique Lyon",
+      "kickoffUTC": "2026-12-06T14:00:00Z",
+      "kickoffLocal": "Dec 6 • 9:00 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.1078,
+        "draw": 0.2446,
+        "away": 0.6476
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 558504,
+      "id": "upcoming:558504",
+      "league": "Serie A",
+      "competitionCode": "SA",
+      "home": "Lazio",
+      "away": "Atalanta",
+      "kickoffUTC": "2026-12-06T14:00:00Z",
+      "kickoffLocal": "Dec 6 • 9:00 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.7475,
+        "draw": 0.2304,
+        "away": 0.0221
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
       "matchId": 565876,
       "id": "upcoming:565876",
       "league": "Bundesliga",
@@ -900,24 +792,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 567371,
-      "id": "upcoming:567371",
-      "league": "Primeira Liga",
-      "competitionCode": "PPL",
-      "home": "Rio Ave",
-      "away": "Casa Pia",
-      "kickoffUTC": "2026-12-06T15:30:00Z",
-      "kickoffLocal": "Dec 6 • 10:30 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.3601,
-        "draw": 0.3265,
-        "away": 0.3134
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 567366,
       "id": "upcoming:567366",
       "league": "Primeira Liga",
@@ -931,6 +805,24 @@
         "home": 0.1362,
         "draw": 0.2507,
         "away": 0.6131
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 567371,
+      "id": "upcoming:567371",
+      "league": "Primeira Liga",
+      "competitionCode": "PPL",
+      "home": "Rio Ave",
+      "away": "Casa Pia",
+      "kickoffUTC": "2026-12-06T15:30:00Z",
+      "kickoffLocal": "Dec 6 • 10:30 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.3601,
+        "draw": 0.3265,
+        "away": 0.3134
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -972,24 +864,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 560672,
-      "id": "upcoming:560672",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Tottenham",
-      "away": "Arsenal",
-      "kickoffUTC": "2026-12-06T16:30:00Z",
-      "kickoffLocal": "Dec 6 • 11:30 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.1395,
-        "draw": 0.2514,
-        "away": 0.6091
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 565880,
       "id": "upcoming:565880",
       "league": "Bundesliga",
@@ -1003,6 +877,24 @@
         "home": 0.3111,
         "draw": 0.3011,
         "away": 0.3878
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 560672,
+      "id": "upcoming:560672",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Tottenham",
+      "away": "Arsenal",
+      "kickoffUTC": "2026-12-06T16:30:00Z",
+      "kickoffLocal": "Dec 6 • 11:30 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.1395,
+        "draw": 0.2514,
+        "away": 0.6091
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -1062,24 +954,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 559607,
-      "id": "upcoming:559607",
-      "league": "Ligue 1",
-      "competitionCode": "FL1",
-      "home": "Marseille",
-      "away": "Nice",
-      "kickoffUTC": "2026-12-06T19:45:00Z",
-      "kickoffLocal": "Dec 6 • 2:45 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.4613,
-        "draw": 0.3087,
-        "away": 0.23
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 558505,
       "id": "upcoming:558505",
       "league": "Serie A",
@@ -1093,6 +967,24 @@
         "home": 0.7684,
         "draw": 0.2244,
         "away": 0.0073
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 559607,
+      "id": "upcoming:559607",
+      "league": "Ligue 1",
+      "competitionCode": "FL1",
+      "home": "Marseille",
+      "away": "Nice",
+      "kickoffUTC": "2026-12-06T19:45:00Z",
+      "kickoffLocal": "Dec 6 • 2:45 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.4613,
+        "draw": 0.3087,
+        "away": 0.23
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -1206,24 +1098,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 575414,
-      "id": "upcoming:575414",
-      "league": "UEFA Champions League",
-      "competitionCode": "CL",
-      "home": "Viking",
-      "away": "Feyenoord",
-      "kickoffUTC": "2026-12-08T17:45:00Z",
-      "kickoffLocal": "Dec 8 • 12:45 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.5794,
-        "draw": 0.2732,
-        "away": 0.1473
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 575413,
       "id": "upcoming:575413",
       "league": "UEFA Champions League",
@@ -1242,55 +1116,19 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 575420,
-      "id": "upcoming:575420",
+      "matchId": 575414,
+      "id": "upcoming:575414",
       "league": "UEFA Champions League",
       "competitionCode": "CL",
-      "home": "Man United",
-      "away": "RB Leipzig",
-      "kickoffUTC": "2026-12-08T20:00:00Z",
-      "kickoffLocal": "Dec 8 • 3:00 PM ET",
+      "home": "Viking",
+      "away": "Feyenoord",
+      "kickoffUTC": "2026-12-08T17:45:00Z",
+      "kickoffLocal": "Dec 8 • 12:45 PM ET",
       "tv": [],
       "hda": {
-        "home": 0.5455,
-        "draw": 0.2826,
-        "away": 0.1719
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 575416,
-      "id": "upcoming:575416",
-      "league": "UEFA Champions League",
-      "competitionCode": "CL",
-      "home": "Aston Villa",
-      "away": "PSG",
-      "kickoffUTC": "2026-12-08T20:00:00Z",
-      "kickoffLocal": "Dec 8 • 3:00 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.0577,
-        "draw": 0.2343,
-        "away": 0.708
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 575418,
-      "id": "upcoming:575418",
-      "league": "UEFA Champions League",
-      "competitionCode": "CL",
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "kickoffUTC": "2026-12-08T20:00:00Z",
-      "kickoffLocal": "Dec 8 • 3:00 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.0798,
-        "draw": 0.2389,
-        "away": 0.6814
+        "home": 0.5794,
+        "draw": 0.2732,
+        "away": 0.1473
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -1368,19 +1206,55 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 575422,
-      "id": "upcoming:575422",
+      "matchId": 575420,
+      "id": "upcoming:575420",
       "league": "UEFA Champions League",
       "competitionCode": "CL",
-      "home": "Real Betis",
-      "away": "Como 1907",
-      "kickoffUTC": "2026-12-09T17:45:00Z",
-      "kickoffLocal": "Dec 9 • 12:45 PM ET",
+      "home": "Man United",
+      "away": "RB Leipzig",
+      "kickoffUTC": "2026-12-08T20:00:00Z",
+      "kickoffLocal": "Dec 8 • 3:00 PM ET",
       "tv": [],
       "hda": {
-        "home": 0.1731,
-        "draw": 0.259,
-        "away": 0.5679
+        "home": 0.5455,
+        "draw": 0.2826,
+        "away": 0.1719
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 575416,
+      "id": "upcoming:575416",
+      "league": "UEFA Champions League",
+      "competitionCode": "CL",
+      "home": "Aston Villa",
+      "away": "PSG",
+      "kickoffUTC": "2026-12-08T20:00:00Z",
+      "kickoffLocal": "Dec 8 • 3:00 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.0577,
+        "draw": 0.2343,
+        "away": 0.708
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 575418,
+      "id": "upcoming:575418",
+      "league": "UEFA Champions League",
+      "competitionCode": "CL",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "kickoffUTC": "2026-12-08T20:00:00Z",
+      "kickoffLocal": "Dec 8 • 3:00 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.0798,
+        "draw": 0.2389,
+        "away": 0.6814
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -1404,6 +1278,24 @@
       "model": "NetThud Table Model v1"
     },
     {
+      "matchId": 575422,
+      "id": "upcoming:575422",
+      "league": "UEFA Champions League",
+      "competitionCode": "CL",
+      "home": "Real Betis",
+      "away": "Como 1907",
+      "kickoffUTC": "2026-12-09T17:45:00Z",
+      "kickoffLocal": "Dec 9 • 12:45 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.1731,
+        "draw": 0.259,
+        "away": 0.5679
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
       "matchId": 564698,
       "id": "upcoming:564698",
       "league": "Primera Division",
@@ -1417,6 +1309,60 @@
         "home": 0.2411,
         "draw": 0.2767,
         "away": 0.4822
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 575295,
+      "id": "upcoming:575295",
+      "league": "UEFA Champions League",
+      "competitionCode": "CL",
+      "home": "Liverpool",
+      "away": "Porto",
+      "kickoffUTC": "2026-12-09T20:00:00Z",
+      "kickoffLocal": "Dec 9 • 3:00 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.7442,
+        "draw": 0.2313,
+        "away": 0.0245
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 575317,
+      "id": "upcoming:575317",
+      "league": "UEFA Champions League",
+      "competitionCode": "CL",
+      "home": "LASK",
+      "away": "Fenerbahçe",
+      "kickoffUTC": "2026-12-09T20:00:00Z",
+      "kickoffLocal": "Dec 9 • 3:00 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.3673,
+        "draw": 0.3313,
+        "away": 0.3013
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 575286,
+      "id": "upcoming:575286",
+      "league": "UEFA Champions League",
+      "competitionCode": "CL",
+      "home": "Dortmund",
+      "away": "Inter",
+      "kickoffUTC": "2026-12-09T20:00:00Z",
+      "kickoffLocal": "Dec 9 • 3:00 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.3857,
+        "draw": 0.337,
+        "away": 0.2773
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -1494,60 +1440,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 575295,
-      "id": "upcoming:575295",
-      "league": "UEFA Champions League",
-      "competitionCode": "CL",
-      "home": "Liverpool",
-      "away": "Porto",
-      "kickoffUTC": "2026-12-09T20:00:00Z",
-      "kickoffLocal": "Dec 9 • 3:00 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.7442,
-        "draw": 0.2313,
-        "away": 0.0245
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 575317,
-      "id": "upcoming:575317",
-      "league": "UEFA Champions League",
-      "competitionCode": "CL",
-      "home": "LASK",
-      "away": "Fenerbahçe",
-      "kickoffUTC": "2026-12-09T20:00:00Z",
-      "kickoffLocal": "Dec 9 • 3:00 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.3673,
-        "draw": 0.3313,
-        "away": 0.3013
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 575286,
-      "id": "upcoming:575286",
-      "league": "UEFA Champions League",
-      "competitionCode": "CL",
-      "home": "Dortmund",
-      "away": "Inter",
-      "kickoffUTC": "2026-12-09T20:00:00Z",
-      "kickoffLocal": "Dec 9 • 3:00 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.3857,
-        "draw": 0.337,
-        "away": 0.2773
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 565888,
       "id": "upcoming:565888",
       "league": "Bundesliga",
@@ -1566,6 +1458,24 @@
       "model": "NetThud Table Model v1"
     },
     {
+      "matchId": 559602,
+      "id": "upcoming:559602",
+      "league": "Ligue 1",
+      "competitionCode": "FL1",
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "kickoffUTC": "2026-12-11T19:45:00Z",
+      "kickoffLocal": "Dec 11 • 2:45 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.1947,
+        "draw": 0.2642,
+        "away": 0.5412
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
       "matchId": 558491,
       "id": "upcoming:558491",
       "league": "Serie A",
@@ -1579,24 +1489,6 @@
         "home": 0.0557,
         "draw": 0.2339,
         "away": 0.7104
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 559602,
-      "id": "upcoming:559602",
-      "league": "Ligue 1",
-      "competitionCode": "FL1",
-      "home": "Auxerre",
-      "away": "Toulouse",
-      "kickoffUTC": "2026-12-11T19:45:00Z",
-      "kickoffLocal": "Dec 11 • 2:45 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.1572,
-        "draw": 0.2553,
-        "away": 0.5875
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
