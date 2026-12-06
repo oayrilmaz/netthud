@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-05T21:31:05.665Z",
-  "dateFrom": "2026-12-04",
-  "dateTo": "2026-12-07",
+  "updated": "2026-12-06T02:45:50.376Z",
+  "dateFrom": "2026-12-05",
+  "dateTo": "2026-12-08",
   "competitions": [
     "PL",
     "PD",
@@ -22,34 +22,10 @@
       "competitionCode": "PPL",
       "when": "2026-12-05",
       "kickoffUTC": "2026-12-05T20:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Braga",
       "away": "Arouca",
-      "score": "2–1",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 560677,
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "when": "2026-12-05",
-      "kickoffUTC": "2026-12-05T20:00:00Z",
-      "status": "IN_PLAY",
-      "home": "Brentford",
-      "away": "Man City",
-      "score": "0–1",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 558813,
-      "league": "Eredivisie",
-      "competitionCode": "DED",
-      "when": "2026-12-05",
-      "kickoffUTC": "2026-12-05T20:00:00Z",
-      "status": "IN_PLAY",
-      "home": "Sittard",
-      "away": "Zwolle",
-      "score": "0–0",
+      "score": "3–2",
       "highlightsUrl": ""
     },
     {
@@ -58,10 +34,34 @@
       "competitionCode": "PD",
       "when": "2026-12-05",
       "kickoffUTC": "2026-12-05T20:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Barça",
       "away": "Celta",
-      "score": "2–0",
+      "score": "4–1",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 558813,
+      "league": "Eredivisie",
+      "competitionCode": "DED",
+      "when": "2026-12-05",
+      "kickoffUTC": "2026-12-05T20:00:00Z",
+      "status": "FINISHED",
+      "home": "Sittard",
+      "away": "Zwolle",
+      "score": "0–0",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 560677,
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "when": "2026-12-05",
+      "kickoffUTC": "2026-12-05T20:00:00Z",
+      "status": "FINISHED",
+      "home": "Brentford",
+      "away": "Man City",
+      "score": "1–1",
       "highlightsUrl": ""
     },
     {
@@ -70,34 +70,10 @@
       "competitionCode": "SA",
       "when": "2026-12-05",
       "kickoffUTC": "2026-12-05T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Napoli",
       "away": "Lecce",
       "score": "0–1",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 559605,
-      "league": "Ligue 1",
-      "competitionCode": "FL1",
-      "when": "2026-12-05",
-      "kickoffUTC": "2026-12-05T19:45:00Z",
-      "status": "IN_PLAY",
-      "home": "RC Lens",
-      "away": "Le Havre",
-      "score": "0–1",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 559611,
-      "league": "Ligue 1",
-      "competitionCode": "FL1",
-      "when": "2026-12-05",
-      "kickoffUTC": "2026-12-05T19:45:00Z",
-      "status": "IN_PLAY",
-      "home": "Paris FC",
-      "away": "Le Mans",
-      "score": "0–0",
       "highlightsUrl": ""
     },
     {
@@ -106,10 +82,22 @@
       "competitionCode": "FL1",
       "when": "2026-12-05",
       "kickoffUTC": "2026-12-05T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Monaco",
       "away": "Angers SCO",
       "score": "2–1",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 559611,
+      "league": "Ligue 1",
+      "competitionCode": "FL1",
+      "when": "2026-12-05",
+      "kickoffUTC": "2026-12-05T19:45:00Z",
+      "status": "FINISHED",
+      "home": "Paris FC",
+      "away": "Le Mans",
+      "score": "0–0",
       "highlightsUrl": ""
     },
     {
@@ -118,10 +106,22 @@
       "competitionCode": "FL1",
       "when": "2026-12-05",
       "kickoffUTC": "2026-12-05T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Strasbourg",
       "away": "Lorient",
       "score": "0–2",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 559605,
+      "league": "Ligue 1",
+      "competitionCode": "FL1",
+      "when": "2026-12-05",
+      "kickoffUTC": "2026-12-05T19:45:00Z",
+      "status": "FINISHED",
+      "home": "RC Lens",
+      "away": "Le Havre",
+      "score": "0–1",
       "highlightsUrl": ""
     },
     {
@@ -161,18 +161,6 @@
       "highlightsUrl": ""
     },
     {
-      "matchId": 564776,
-      "league": "Primera Division",
-      "competitionCode": "PD",
-      "when": "2026-12-05",
-      "kickoffUTC": "2026-12-05T17:30:00Z",
-      "status": "FINISHED",
-      "home": "Villarreal",
-      "away": "Real Sociedad",
-      "score": "3–1",
-      "highlightsUrl": ""
-    },
-    {
       "matchId": 565878,
       "league": "Bundesliga",
       "competitionCode": "BL1",
@@ -194,6 +182,18 @@
       "home": "Nottingham",
       "away": "Brighton Hove",
       "score": "0–0",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 564776,
+      "league": "Primera Division",
+      "competitionCode": "PD",
+      "when": "2026-12-05",
+      "kickoffUTC": "2026-12-05T17:30:00Z",
+      "status": "FINISHED",
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "score": "3–1",
       "highlightsUrl": ""
     },
     {
@@ -233,18 +233,6 @@
       "highlightsUrl": ""
     },
     {
-      "matchId": 567369,
-      "league": "Primeira Liga",
-      "competitionCode": "PPL",
-      "when": "2026-12-05",
-      "kickoffUTC": "2026-12-05T15:30:00Z",
-      "status": "FINISHED",
-      "home": "CD Nacional",
-      "away": "SL Benfica",
-      "score": "0–4",
-      "highlightsUrl": ""
-    },
-    {
       "matchId": 558816,
       "league": "Eredivisie",
       "competitionCode": "DED",
@@ -257,6 +245,18 @@
       "highlightsUrl": ""
     },
     {
+      "matchId": 567369,
+      "league": "Primeira Liga",
+      "competitionCode": "PPL",
+      "when": "2026-12-05",
+      "kickoffUTC": "2026-12-05T15:30:00Z",
+      "status": "FINISHED",
+      "home": "CD Nacional",
+      "away": "SL Benfica",
+      "score": "0–4",
+      "highlightsUrl": ""
+    },
+    {
       "matchId": 564777,
       "league": "Primera Division",
       "competitionCode": "PD",
@@ -266,18 +266,6 @@
       "home": "Rayo Vallecano",
       "away": "Levante",
       "score": "2–1",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 560679,
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "when": "2026-12-05",
-      "kickoffUTC": "2026-12-05T15:00:00Z",
-      "status": "FINISHED",
-      "home": "Aston Villa",
-      "away": "Crystal Palace",
-      "score": "3–3",
       "highlightsUrl": ""
     },
     {
@@ -302,6 +290,30 @@
       "home": "Leeds United",
       "away": "Ipswich Town",
       "score": "2–1",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 560679,
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "when": "2026-12-05",
+      "kickoffUTC": "2026-12-05T15:00:00Z",
+      "status": "FINISHED",
+      "home": "Aston Villa",
+      "away": "Crystal Palace",
+      "score": "3–3",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 565883,
+      "league": "Bundesliga",
+      "competitionCode": "BL1",
+      "when": "2026-12-05",
+      "kickoffUTC": "2026-12-05T14:30:00Z",
+      "status": "FINISHED",
+      "home": "Augsburg",
+      "away": "1. FC Köln",
+      "score": "2–0",
       "highlightsUrl": ""
     },
     {
@@ -338,18 +350,6 @@
       "home": "Leverkusen",
       "away": "M'gladbach",
       "score": "3–1",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 565883,
-      "league": "Bundesliga",
-      "competitionCode": "BL1",
-      "when": "2026-12-05",
-      "kickoffUTC": "2026-12-05T14:30:00Z",
-      "status": "FINISHED",
-      "home": "Augsburg",
-      "away": "1. FC Köln",
-      "score": "2–0",
       "highlightsUrl": ""
     },
     {
@@ -398,78 +398,6 @@
       "home": "Chelsea",
       "away": "Liverpool",
       "score": "3–0",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 567365,
-      "league": "Primeira Liga",
-      "competitionCode": "PPL",
-      "when": "2026-12-04",
-      "kickoffUTC": "2026-12-04T20:15:00Z",
-      "status": "FINISHED",
-      "home": "Sporting CP",
-      "away": "Marítimo",
-      "score": "3–2",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 564770,
-      "league": "Primera Division",
-      "competitionCode": "PD",
-      "when": "2026-12-04",
-      "kickoffUTC": "2026-12-04T20:00:00Z",
-      "status": "FINISHED",
-      "home": "Alavés",
-      "away": "Espanyol",
-      "score": "2–2",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 559609,
-      "league": "Ligue 1",
-      "competitionCode": "FL1",
-      "when": "2026-12-04",
-      "kickoffUTC": "2026-12-04T19:45:00Z",
-      "status": "FINISHED",
-      "home": "Toulouse",
-      "away": "PSG",
-      "score": "0–2",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 558502,
-      "league": "Serie A",
-      "competitionCode": "SA",
-      "when": "2026-12-04",
-      "kickoffUTC": "2026-12-04T19:45:00Z",
-      "status": "FINISHED",
-      "home": "Bologna",
-      "away": "Roma",
-      "score": "1–0",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 565882,
-      "league": "Bundesliga",
-      "competitionCode": "BL1",
-      "when": "2026-12-04",
-      "kickoffUTC": "2026-12-04T19:30:00Z",
-      "status": "FINISHED",
-      "home": "Bayern",
-      "away": "SC Paderborn",
-      "score": "1–0",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 558812,
-      "league": "Eredivisie",
-      "competitionCode": "DED",
-      "when": "2026-12-04",
-      "kickoffUTC": "2026-12-04T19:00:00Z",
-      "status": "FINISHED",
-      "home": "Telstar",
-      "away": "Groningen",
-      "score": "1–1",
       "highlightsUrl": ""
     }
   ]
