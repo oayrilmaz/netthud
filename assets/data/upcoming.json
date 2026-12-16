@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:42:35.021Z",
+  "generatedAt": "2026-12-16T09:58:10.789Z",
   "days": 7,
   "limit": 160,
   "competitions": [
@@ -216,6 +216,24 @@
       "model": "NetThud Table Model v1"
     },
     {
+      "matchId": 560692,
+      "id": "upcoming:560692",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "kickoffUTC": "2026-12-19T15:00:00Z",
+      "kickoffLocal": "Dec 19 • 10:00 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.6592,
+        "draw": 0.2527,
+        "away": 0.0881
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
       "matchId": 560698,
       "id": "upcoming:560698",
       "league": "Premier League",
@@ -247,24 +265,6 @@
         "home": 0.51,
         "draw": 0.2931,
         "away": 0.1969
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 560692,
-      "id": "upcoming:560692",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Leeds United",
-      "away": "Fulham",
-      "kickoffUTC": "2026-12-19T15:00:00Z",
-      "kickoffLocal": "Dec 19 • 10:00 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.6592,
-        "draw": 0.2527,
-        "away": 0.0881
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -432,24 +432,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 564793,
-      "id": "upcoming:564793",
-      "league": "Primera Division",
-      "competitionCode": "PD",
-      "home": "Barça",
-      "away": "Real Sociedad",
-      "kickoffUTC": "2026-12-19T20:00:00Z",
-      "kickoffLocal": "Dec 19 • 3:00 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.7699,
-        "draw": 0.2239,
-        "away": 0.0062
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 558799,
       "id": "upcoming:558799",
       "league": "Eredivisie",
@@ -463,6 +445,24 @@
         "home": 0.0618,
         "draw": 0.2352,
         "away": 0.703
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 564793,
+      "id": "upcoming:564793",
+      "league": "Primera Division",
+      "competitionCode": "PD",
+      "home": "Barça",
+      "away": "Real Sociedad",
+      "kickoffUTC": "2026-12-19T20:00:00Z",
+      "kickoffLocal": "Dec 19 • 3:00 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.7699,
+        "draw": 0.2239,
+        "away": 0.0062
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
