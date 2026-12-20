@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-19T21:43:19.669Z",
-  "dateFrom": "2026-12-18",
-  "dateTo": "2026-12-21",
+  "updated": "2026-12-20T00:05:40.358Z",
+  "dateFrom": "2026-12-19",
+  "dateTo": "2026-12-22",
   "competitions": [
     "PL",
     "PD",
@@ -22,22 +22,10 @@
       "competitionCode": "PPL",
       "when": "2026-12-19",
       "kickoffUTC": "2026-12-19T20:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Arouca",
       "away": "Casa Pia",
       "score": "1–1",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 558799,
-      "league": "Eredivisie",
-      "competitionCode": "DED",
-      "when": "2026-12-19",
-      "kickoffUTC": "2026-12-19T20:00:00Z",
-      "status": "IN_PLAY",
-      "home": "Utrecht",
-      "away": "Heerenveen",
-      "score": "0–0",
       "highlightsUrl": ""
     },
     {
@@ -46,10 +34,22 @@
       "competitionCode": "PD",
       "when": "2026-12-19",
       "kickoffUTC": "2026-12-19T20:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Barça",
       "away": "Real Sociedad",
       "score": "3–0",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 558799,
+      "league": "Eredivisie",
+      "competitionCode": "DED",
+      "when": "2026-12-19",
+      "kickoffUTC": "2026-12-19T20:00:00Z",
+      "status": "FINISHED",
+      "home": "Utrecht",
+      "away": "Heerenveen",
+      "score": "0–0",
       "highlightsUrl": ""
     },
     {
@@ -58,7 +58,7 @@
       "competitionCode": "SA",
       "when": "2026-12-19",
       "kickoffUTC": "2026-12-19T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Roma",
       "away": "Juventus",
       "score": "0–3",
@@ -197,18 +197,6 @@
       "highlightsUrl": ""
     },
     {
-      "matchId": 565895,
-      "league": "Bundesliga",
-      "competitionCode": "BL1",
-      "when": "2026-12-19",
-      "kickoffUTC": "2026-12-19T14:30:00Z",
-      "status": "FINISHED",
-      "home": "Elversberg",
-      "away": "HSV",
-      "score": "1–1",
-      "highlightsUrl": ""
-    },
-    {
       "matchId": 565901,
       "league": "Bundesliga",
       "competitionCode": "BL1",
@@ -230,6 +218,18 @@
       "home": "Mainz",
       "away": "1. FC Köln",
       "score": "2–2",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 565895,
+      "league": "Bundesliga",
+      "competitionCode": "BL1",
+      "when": "2026-12-19",
+      "kickoffUTC": "2026-12-19T14:30:00Z",
+      "status": "FINISHED",
+      "home": "Elversberg",
+      "away": "HSV",
+      "score": "1–1",
       "highlightsUrl": ""
     },
     {
@@ -278,54 +278,6 @@
       "home": "Brentford",
       "away": "Newcastle",
       "score": "1–4",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 558486,
-      "league": "Serie A",
-      "competitionCode": "SA",
-      "when": "2026-12-18",
-      "kickoffUTC": "2026-12-18T19:45:00Z",
-      "status": "FINISHED",
-      "home": "Lecce",
-      "away": "Inter",
-      "score": "1–5",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 565894,
-      "league": "Bundesliga",
-      "competitionCode": "BL1",
-      "when": "2026-12-18",
-      "kickoffUTC": "2026-12-18T19:30:00Z",
-      "status": "FINISHED",
-      "home": "Bayern",
-      "away": "Bremen",
-      "score": "2–0",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 558794,
-      "league": "Eredivisie",
-      "competitionCode": "DED",
-      "when": "2026-12-18",
-      "kickoffUTC": "2026-12-18T19:00:00Z",
-      "status": "FINISHED",
-      "home": "Telstar",
-      "away": "Willem II",
-      "score": "2–0",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 558482,
-      "league": "Serie A",
-      "competitionCode": "SA",
-      "when": "2026-12-18",
-      "kickoffUTC": "2026-12-18T17:30:00Z",
-      "status": "FINISHED",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "score": "2–6",
       "highlightsUrl": ""
     }
   ]
