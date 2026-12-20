@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:49:13.357Z",
+  "generatedAt": "2026-12-20T23:06:46.869Z",
   "days": 7,
   "limit": 160,
   "competitions": [
@@ -17,60 +17,6 @@
   ],
   "model": "NetThud Table Model v1",
   "items": [
-    {
-      "matchId": 558483,
-      "id": "upcoming:558483",
-      "league": "Serie A",
-      "competitionCode": "SA",
-      "home": "Atalanta",
-      "away": "Napoli",
-      "kickoffUTC": "2026-12-20T19:45:00Z",
-      "kickoffLocal": "Dec 20 • 2:45 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.4193,
-        "draw": 0.3237,
-        "away": 0.257
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 564796,
-      "id": "upcoming:564796",
-      "league": "Primera Division",
-      "competitionCode": "PD",
-      "home": "Deportivo",
-      "away": "Real Madrid",
-      "kickoffUTC": "2026-12-20T20:00:00Z",
-      "kickoffLocal": "Dec 20 • 3:00 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.0362,
-        "draw": 0.2298,
-        "away": 0.734
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 567389,
-      "id": "upcoming:567389",
-      "league": "Primeira Liga",
-      "competitionCode": "PPL",
-      "home": "Santa Clara",
-      "away": "Vitória SC",
-      "kickoffUTC": "2026-12-20T20:30:00Z",
-      "kickoffLocal": "Dec 20 • 3:30 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.6573,
-        "draw": 0.2532,
-        "away": 0.0895
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
     {
       "matchId": 567383,
       "id": "upcoming:567383",
@@ -90,24 +36,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 560701,
-      "id": "upcoming:560701",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "kickoffUTC": "2026-12-21T20:00:00Z",
-      "kickoffLocal": "Dec 21 • 3:00 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.4008,
-        "draw": 0.3309,
-        "away": 0.2683
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 564788,
       "id": "upcoming:564788",
       "league": "Primera Division",
@@ -121,6 +49,24 @@
         "home": 0.2993,
         "draw": 0.2963,
         "away": 0.4044
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 560701,
+      "id": "upcoming:560701",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "kickoffUTC": "2026-12-21T20:00:00Z",
+      "kickoffLocal": "Dec 21 • 3:00 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.4008,
+        "draw": 0.3309,
+        "away": 0.2683
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -198,6 +144,24 @@
       "model": "NetThud Table Model v1"
     },
     {
+      "matchId": 560708,
+      "id": "upcoming:560708",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Fulham",
+      "away": "Brighton Hove",
+      "kickoffUTC": "2026-12-26T15:00:00Z",
+      "kickoffLocal": "Dec 26 • 10:00 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.0493,
+        "draw": 0.2326,
+        "away": 0.7181
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
       "matchId": 560711,
       "id": "upcoming:560711",
       "league": "Premier League",
@@ -247,24 +211,6 @@
         "home": 0.5128,
         "draw": 0.2922,
         "away": 0.1949
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 560708,
-      "id": "upcoming:560708",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Fulham",
-      "away": "Brighton Hove",
-      "kickoffUTC": "2026-12-26T15:00:00Z",
-      "kickoffLocal": "Dec 26 • 10:00 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.0493,
-        "draw": 0.2326,
-        "away": 0.7181
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -334,9 +280,9 @@
       "kickoffLocal": "Dec 27 • 10:30 AM ET",
       "tv": [],
       "hda": {
-        "home": 0.6685,
-        "draw": 0.2504,
-        "away": 0.0811
+        "home": 0.6576,
+        "draw": 0.2531,
+        "away": 0.0893
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
