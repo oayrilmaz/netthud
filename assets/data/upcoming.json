@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:05:44.273Z",
+  "generatedAt": "2026-12-20T05:00:33.152Z",
   "days": 7,
   "limit": 160,
   "competitions": [
@@ -72,24 +72,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 558792,
-      "id": "upcoming:558792",
-      "league": "Eredivisie",
-      "competitionCode": "DED",
-      "home": "Cambuur",
-      "away": "Groningen",
-      "kickoffUTC": "2026-12-20T13:30:00Z",
-      "kickoffLocal": "Dec 20 • 8:30 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.3453,
-        "draw": 0.3176,
-        "away": 0.3372
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 558797,
       "id": "upcoming:558797",
       "league": "Eredivisie",
@@ -103,6 +85,24 @@
         "home": 0.2836,
         "draw": 0.2904,
         "away": 0.426
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 558792,
+      "id": "upcoming:558792",
+      "league": "Eredivisie",
+      "competitionCode": "DED",
+      "home": "Cambuur",
+      "away": "Groningen",
+      "kickoffUTC": "2026-12-20T13:30:00Z",
+      "kickoffLocal": "Dec 20 • 8:30 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.3453,
+        "draw": 0.3176,
+        "away": 0.3372
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
