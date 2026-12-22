@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:33:13.621Z",
+  "generatedAt": "2026-12-22T15:18:29.099Z",
   "days": 7,
   "limit": 160,
   "competitions": [
@@ -90,24 +90,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 560711,
-      "id": "upcoming:560711",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "kickoffUTC": "2026-12-26T15:00:00Z",
-      "kickoffLocal": "Dec 26 • 10:00 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.0757,
-        "draw": 0.238,
-        "away": 0.6862
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 560709,
       "id": "upcoming:560709",
       "league": "Premier League",
@@ -139,6 +121,24 @@
         "home": 0.5128,
         "draw": 0.2922,
         "away": 0.1949
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 560711,
+      "id": "upcoming:560711",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "kickoffUTC": "2026-12-26T15:00:00Z",
+      "kickoffLocal": "Dec 26 • 10:00 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.0757,
+        "draw": 0.238,
+        "away": 0.6862
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -301,6 +301,96 @@
         "home": 0.7697,
         "draw": 0.224,
         "away": 0.0064
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 567393,
+      "id": "upcoming:567393",
+      "league": "Primeira Liga",
+      "competitionCode": "PPL",
+      "home": "Casa Pia",
+      "away": "Famalicão",
+      "kickoffUTC": "2026-12-29T18:45:00Z",
+      "kickoffLocal": "Dec 29 • 1:45 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.1968,
+        "draw": 0.2647,
+        "away": 0.5385
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 560716,
+      "id": "upcoming:560716",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "kickoffUTC": "2026-12-29T19:30:00Z",
+      "kickoffLocal": "Dec 29 • 2:30 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.3203,
+        "draw": 0.3051,
+        "away": 0.3746
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 560719,
+      "id": "upcoming:560719",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Tottenham",
+      "away": "Brighton Hove",
+      "kickoffUTC": "2026-12-29T19:30:00Z",
+      "kickoffLocal": "Dec 29 • 2:30 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.1215,
+        "draw": 0.2475,
+        "away": 0.6309
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 560720,
+      "id": "upcoming:560720",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Everton",
+      "away": "Man City",
+      "kickoffUTC": "2026-12-29T20:15:00Z",
+      "kickoffLocal": "Dec 29 • 3:15 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.1103,
+        "draw": 0.2452,
+        "away": 0.6446
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 567397,
+      "id": "upcoming:567397",
+      "league": "Primeira Liga",
+      "competitionCode": "PPL",
+      "home": "SL Benfica",
+      "away": "Sporting CP",
+      "kickoffUTC": "2026-12-29T20:45:00Z",
+      "kickoffLocal": "Dec 29 • 3:45 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.6447,
+        "draw": 0.2563,
+        "away": 0.099
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
