@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:00:48.463Z",
+  "generatedAt": "2026-12-22T07:33:13.621Z",
   "days": 7,
   "limit": 160,
   "competitions": [
@@ -90,6 +90,24 @@
       "model": "NetThud Table Model v1"
     },
     {
+      "matchId": 560711,
+      "id": "upcoming:560711",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "kickoffUTC": "2026-12-26T15:00:00Z",
+      "kickoffLocal": "Dec 26 • 10:00 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.0757,
+        "draw": 0.238,
+        "away": 0.6862
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
       "matchId": 560709,
       "id": "upcoming:560709",
       "league": "Premier League",
@@ -121,24 +139,6 @@
         "home": 0.5128,
         "draw": 0.2922,
         "away": 0.1949
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 560711,
-      "id": "upcoming:560711",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "kickoffUTC": "2026-12-26T15:00:00Z",
-      "kickoffLocal": "Dec 26 • 10:00 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.0757,
-        "draw": 0.238,
-        "away": 0.6862
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
