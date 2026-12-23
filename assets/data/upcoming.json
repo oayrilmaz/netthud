@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:13:06.837Z",
+  "generatedAt": "2026-12-23T07:18:06.335Z",
   "days": 7,
   "limit": 160,
   "competitions": [
@@ -54,6 +54,24 @@
       "model": "NetThud Table Model v1"
     },
     {
+      "matchId": 560709,
+      "id": "upcoming:560709",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "kickoffUTC": "2026-12-26T15:00:00Z",
+      "kickoffLocal": "Dec 26 • 10:00 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.3333,
+        "draw": 0.3113,
+        "away": 0.3554
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
       "matchId": 560705,
       "id": "upcoming:560705",
       "league": "Premier League",
@@ -85,24 +103,6 @@
         "home": 0.0757,
         "draw": 0.238,
         "away": 0.6862
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 560709,
-      "id": "upcoming:560709",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Tottenham",
-      "away": "Bournemouth",
-      "kickoffUTC": "2026-12-26T15:00:00Z",
-      "kickoffLocal": "Dec 26 • 10:00 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.3333,
-        "draw": 0.3113,
-        "away": 0.3554
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
