@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:00:39.850Z",
+  "generatedAt": "2026-12-27T22:52:30.719Z",
   "days": 7,
   "limit": 160,
   "competitions": [
@@ -17,78 +17,6 @@
   ],
   "model": "NetThud Table Model v1",
   "items": [
-    {
-      "matchId": 560706,
-      "id": "upcoming:560706",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "kickoffUTC": "2026-12-27T14:00:00Z",
-      "kickoffLocal": "Dec 27 • 9:00 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.1297,
-        "draw": 0.2492,
-        "away": 0.6211
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 567395,
-      "id": "upcoming:567395",
-      "league": "Primeira Liga",
-      "competitionCode": "PPL",
-      "home": "Santa Clara",
-      "away": "Amadora",
-      "kickoffUTC": "2026-12-27T15:30:00Z",
-      "kickoffLocal": "Dec 27 • 10:30 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.702,
-        "draw": 0.2421,
-        "away": 0.0559
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 560703,
-      "id": "upcoming:560703",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Man United",
-      "away": "Nottingham",
-      "kickoffUTC": "2026-12-27T16:30:00Z",
-      "kickoffLocal": "Dec 27 • 11:30 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.3087,
-        "draw": 0.3001,
-        "away": 0.3912
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 560704,
-      "id": "upcoming:560704",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "kickoffUTC": "2026-12-27T19:00:00Z",
-      "kickoffLocal": "Dec 27 • 2:00 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.03,
-        "draw": 0.2284,
-        "away": 0.7415
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
     {
       "matchId": 567399,
       "id": "upcoming:567399",
@@ -234,24 +162,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 560713,
-      "id": "upcoming:560713",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Coventry City",
-      "away": "Brentford",
-      "kickoffUTC": "2026-12-30T19:30:00Z",
-      "kickoffLocal": "Dec 30 • 2:30 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.1042,
-        "draw": 0.2439,
-        "away": 0.6519
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 560715,
       "id": "upcoming:560715",
       "league": "Premier League",
@@ -280,9 +190,9 @@
       "kickoffLocal": "Dec 30 • 2:30 PM ET",
       "tv": [],
       "hda": {
-        "home": 0.1737,
-        "draw": 0.2591,
-        "away": 0.5672
+        "home": 0.175,
+        "draw": 0.2594,
+        "away": 0.5657
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -306,6 +216,24 @@
       "model": "NetThud Table Model v1"
     },
     {
+      "matchId": 560713,
+      "id": "upcoming:560713",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "kickoffUTC": "2026-12-30T19:30:00Z",
+      "kickoffLocal": "Dec 30 • 2:30 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.1042,
+        "draw": 0.2439,
+        "away": 0.6519
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
       "matchId": 560712,
       "id": "upcoming:560712",
       "league": "Premier League",
@@ -316,9 +244,9 @@
       "kickoffLocal": "Dec 30 • 2:30 PM ET",
       "tv": [],
       "hda": {
-        "home": 0.032,
-        "draw": 0.2289,
-        "away": 0.7391
+        "home": 0.0317,
+        "draw": 0.2288,
+        "away": 0.7394
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -342,24 +270,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 560718,
-      "id": "upcoming:560718",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "kickoffUTC": "2026-12-30T20:15:00Z",
-      "kickoffLocal": "Dec 30 • 3:15 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.1081,
-        "draw": 0.2447,
-        "away": 0.6472
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 560714,
       "id": "upcoming:560714",
       "league": "Premier League",
@@ -373,6 +283,24 @@
         "home": 0.3681,
         "draw": 0.3319,
         "away": 0.3
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 560718,
+      "id": "upcoming:560718",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "kickoffUTC": "2026-12-30T20:15:00Z",
+      "kickoffLocal": "Dec 30 • 3:15 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.1081,
+        "draw": 0.2447,
+        "away": 0.6472
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -450,24 +378,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 558478,
-      "id": "upcoming:558478",
-      "league": "Serie A",
-      "competitionCode": "SA",
-      "home": "Fiorentina",
-      "away": "Lazio",
-      "kickoffUTC": "2027-01-02T14:00:00Z",
-      "kickoffLocal": "Jan 2 • 9:00 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.0098,
-        "draw": 0.2235,
-        "away": 0.7667
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 558474,
       "id": "upcoming:558474",
       "league": "Serie A",
@@ -486,37 +396,19 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 560727,
-      "id": "upcoming:560727",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Liverpool",
-      "away": "Coventry City",
-      "kickoffUTC": "2027-01-02T15:00:00Z",
-      "kickoffLocal": "Jan 2 • 10:00 AM ET",
+      "matchId": 558478,
+      "id": "upcoming:558478",
+      "league": "Serie A",
+      "competitionCode": "SA",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "kickoffUTC": "2027-01-02T14:00:00Z",
+      "kickoffLocal": "Jan 2 • 9:00 AM ET",
       "tv": [],
       "hda": {
-        "home": 0.7064,
-        "draw": 0.241,
-        "away": 0.0526
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 560723,
-      "id": "upcoming:560723",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Brentford",
-      "away": "Crystal Palace",
-      "kickoffUTC": "2027-01-02T15:00:00Z",
-      "kickoffLocal": "Jan 2 • 10:00 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.7051,
-        "draw": 0.2413,
-        "away": 0.0535
+        "home": 0.0098,
+        "draw": 0.2235,
+        "away": 0.7667
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -550,9 +442,45 @@
       "kickoffLocal": "Jan 2 • 10:00 AM ET",
       "tv": [],
       "hda": {
-        "home": 0.7563,
-        "draw": 0.228,
-        "away": 0.0157
+        "home": 0.7565,
+        "draw": 0.2279,
+        "away": 0.0156
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 560727,
+      "id": "upcoming:560727",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "kickoffUTC": "2027-01-02T15:00:00Z",
+      "kickoffLocal": "Jan 2 • 10:00 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.7064,
+        "draw": 0.241,
+        "away": 0.0526
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 560723,
+      "id": "upcoming:560723",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "kickoffUTC": "2027-01-02T15:00:00Z",
+      "kickoffLocal": "Jan 2 • 10:00 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.7045,
+        "draw": 0.2415,
+        "away": 0.054
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -630,24 +558,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 560722,
-      "id": "upcoming:560722",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Bournemouth",
-      "away": "Aston Villa",
-      "kickoffUTC": "2027-01-02T17:30:00Z",
-      "kickoffLocal": "Jan 2 • 12:30 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.2576,
-        "draw": 0.2817,
-        "away": 0.4607
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 564799,
       "id": "upcoming:564799",
       "league": "Primera Division",
@@ -666,6 +576,24 @@
       "model": "NetThud Table Model v1"
     },
     {
+      "matchId": 560722,
+      "id": "upcoming:560722",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Bournemouth",
+      "away": "Aston Villa",
+      "kickoffUTC": "2027-01-02T17:30:00Z",
+      "kickoffLocal": "Jan 2 • 12:30 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.2576,
+        "draw": 0.2817,
+        "away": 0.4607
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
       "matchId": 558475,
       "id": "upcoming:558475",
       "league": "Serie A",
@@ -679,24 +607,6 @@
         "home": 0.0778,
         "draw": 0.2385,
         "away": 0.6837
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
-      "matchId": 559588,
-      "id": "upcoming:559588",
-      "league": "Ligue 1",
-      "competitionCode": "FL1",
-      "home": "Troyes",
-      "away": "Stade Rennais",
-      "kickoffUTC": "2027-01-02T20:00:00Z",
-      "kickoffLocal": "Jan 2 • 3:00 PM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.1341,
-        "draw": 0.2502,
-        "away": 0.6157
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -751,6 +661,24 @@
         "home": 0.6573,
         "draw": 0.2532,
         "away": 0.0895
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 559588,
+      "id": "upcoming:559588",
+      "league": "Ligue 1",
+      "competitionCode": "FL1",
+      "home": "Troyes",
+      "away": "Stade Rennais",
+      "kickoffUTC": "2027-01-02T20:00:00Z",
+      "kickoffLocal": "Jan 2 • 3:00 PM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.1341,
+        "draw": 0.2502,
+        "away": 0.6157
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -864,24 +792,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 560728,
-      "id": "upcoming:560728",
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "home": "Chelsea",
-      "away": "Newcastle",
-      "kickoffUTC": "2027-01-03T14:00:00Z",
-      "kickoffLocal": "Jan 3 • 9:00 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.4136,
-        "draw": 0.3259,
-        "away": 0.2605
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 558470,
       "id": "upcoming:558470",
       "league": "Serie A",
@@ -895,6 +805,24 @@
         "home": 0.7485,
         "draw": 0.2302,
         "away": 0.0214
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 560728,
+      "id": "upcoming:560728",
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "home": "Chelsea",
+      "away": "Newcastle",
+      "kickoffUTC": "2027-01-03T14:00:00Z",
+      "kickoffLocal": "Jan 3 • 9:00 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.4136,
+        "draw": 0.3259,
+        "away": 0.2605
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
@@ -936,24 +864,6 @@
       "model": "NetThud Table Model v1"
     },
     {
-      "matchId": 559593,
-      "id": "upcoming:559593",
-      "league": "Ligue 1",
-      "competitionCode": "FL1",
-      "home": "Lille",
-      "away": "Strasbourg",
-      "kickoffUTC": "2027-01-03T16:15:00Z",
-      "kickoffLocal": "Jan 3 • 11:15 AM ET",
-      "tv": [],
-      "hda": {
-        "home": 0.6207,
-        "draw": 0.2624,
-        "away": 0.1168
-      },
-      "highlightsUrl": "",
-      "model": "NetThud Table Model v1"
-    },
-    {
       "matchId": 559591,
       "id": "upcoming:559591",
       "league": "Ligue 1",
@@ -967,6 +877,24 @@
         "home": 0.7356,
         "draw": 0.2336,
         "away": 0.0308
+      },
+      "highlightsUrl": "",
+      "model": "NetThud Table Model v1"
+    },
+    {
+      "matchId": 559593,
+      "id": "upcoming:559593",
+      "league": "Ligue 1",
+      "competitionCode": "FL1",
+      "home": "Lille",
+      "away": "Strasbourg",
+      "kickoffUTC": "2027-01-03T16:15:00Z",
+      "kickoffLocal": "Jan 3 • 11:15 AM ET",
+      "tv": [],
+      "hda": {
+        "home": 0.6207,
+        "draw": 0.2624,
+        "away": 0.1168
       },
       "highlightsUrl": "",
       "model": "NetThud Table Model v1"
