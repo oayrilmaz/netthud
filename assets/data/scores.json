@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-30T21:35:01.878Z",
-  "dateFrom": "2026-12-29",
-  "dateTo": "2027-01-01",
+  "updated": "2026-12-31T01:58:03.187Z",
+  "dateFrom": "2026-12-30",
+  "dateTo": "2027-01-02",
   "competitions": [
     "PL",
     "PD",
@@ -22,22 +22,10 @@
       "competitionCode": "PPL",
       "when": "2026-12-30",
       "kickoffUTC": "2026-12-30T20:15:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Estoril Praia",
       "away": "Alverca",
-      "score": "1–0",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 560714,
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "when": "2026-12-30",
-      "kickoffUTC": "2026-12-30T20:15:00Z",
-      "status": "IN_PLAY",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "score": "2–1",
+      "score": "1–1",
       "highlightsUrl": ""
     },
     {
@@ -46,10 +34,22 @@
       "competitionCode": "PL",
       "when": "2026-12-30",
       "kickoffUTC": "2026-12-30T20:15:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Ipswich Town",
       "away": "Chelsea",
-      "score": "0–2",
+      "score": "0–4",
+      "highlightsUrl": ""
+    },
+    {
+      "matchId": 560714,
+      "league": "Premier League",
+      "competitionCode": "PL",
+      "when": "2026-12-30",
+      "kickoffUTC": "2026-12-30T20:15:00Z",
+      "status": "FINISHED",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "score": "2–5",
       "highlightsUrl": ""
     },
     {
@@ -65,15 +65,15 @@
       "highlightsUrl": ""
     },
     {
-      "matchId": 560721,
+      "matchId": 560713,
       "league": "Premier League",
       "competitionCode": "PL",
       "when": "2026-12-30",
       "kickoffUTC": "2026-12-30T19:30:00Z",
-      "status": "IN_PLAY",
-      "home": "Crystal Palace",
-      "away": "Bournemouth",
-      "score": "0–2",
+      "status": "FINISHED",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "score": "1–3",
       "highlightsUrl": ""
     },
     {
@@ -89,18 +89,6 @@
       "highlightsUrl": ""
     },
     {
-      "matchId": 560713,
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "when": "2026-12-30",
-      "kickoffUTC": "2026-12-30T19:30:00Z",
-      "status": "FINISHED",
-      "home": "Coventry City",
-      "away": "Brentford",
-      "score": "1–3",
-      "highlightsUrl": ""
-    },
-    {
       "matchId": 560712,
       "league": "Premier League",
       "competitionCode": "PL",
@@ -113,63 +101,15 @@
       "highlightsUrl": ""
     },
     {
-      "matchId": 567397,
-      "league": "Primeira Liga",
-      "competitionCode": "PPL",
-      "when": "2026-12-29",
-      "kickoffUTC": "2026-12-29T20:45:00Z",
-      "status": "FINISHED",
-      "home": "SL Benfica",
-      "away": "Sporting CP",
-      "score": "3–1",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 560720,
+      "matchId": 560721,
       "league": "Premier League",
       "competitionCode": "PL",
-      "when": "2026-12-29",
-      "kickoffUTC": "2026-12-29T20:15:00Z",
+      "when": "2026-12-30",
+      "kickoffUTC": "2026-12-30T19:30:00Z",
       "status": "FINISHED",
-      "home": "Everton",
-      "away": "Man City",
-      "score": "0–0",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 560719,
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "when": "2026-12-29",
-      "kickoffUTC": "2026-12-29T19:30:00Z",
-      "status": "FINISHED",
-      "home": "Tottenham",
-      "away": "Brighton Hove",
-      "score": "1–1",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 560716,
-      "league": "Premier League",
-      "competitionCode": "PL",
-      "when": "2026-12-29",
-      "kickoffUTC": "2026-12-29T19:30:00Z",
-      "status": "FINISHED",
-      "home": "Hull City",
-      "away": "Leeds United",
-      "score": "0–5",
-      "highlightsUrl": ""
-    },
-    {
-      "matchId": 567393,
-      "league": "Primeira Liga",
-      "competitionCode": "PPL",
-      "when": "2026-12-29",
-      "kickoffUTC": "2026-12-29T18:45:00Z",
-      "status": "FINISHED",
-      "home": "Casa Pia",
-      "away": "Famalicão",
-      "score": "2–2",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "score": "0–2",
       "highlightsUrl": ""
     }
   ]
